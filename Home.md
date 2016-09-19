@@ -1,1 +1,3 @@
-Welcome to the digcross wiki!
+Preliminary class overview:
+
+[[classes.png]]
